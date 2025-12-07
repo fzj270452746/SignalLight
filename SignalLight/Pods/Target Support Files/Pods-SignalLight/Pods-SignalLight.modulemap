@@ -1,0 +1,6 @@
+framework module Pods_SignalLight {
+  umbrella header "Pods-SignalLight-umbrella.h"
+
+  export *
+  module * { export * }
+}
